@@ -24,5 +24,6 @@ One key for both Blit and Rune is $29.
 | App | What it does | Price |
 |:--|:--|:--|
 | **[Bin](https://bin.floor1point2.com)** | A CD ripper: secure, verified, maximum-compression FLAC from one Apple USB SuperDrive. | Free, GPL 2 or later · [source](https://github.com/floor1point2/Bin) |
+| **[X for macOS](https://x.floor1point2.com)** | An unofficial Mac app that keeps X's For you and Following feeds in their own window, with automatic refresh that waits while you read. | Free, MIT · [source](https://github.com/floor1point2/X) |
 
 <sub>[floor1point2.com](https://floor1point2.com) · [hello@floor1point2.com](mailto:hello@floor1point2.com)</sub>
