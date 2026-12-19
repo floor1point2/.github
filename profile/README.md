@@ -8,8 +8,11 @@
 | **[Rune](https://rune.floor1point2.com)** | A small, fast text editor, with one scratch file in iCloud Drive that all your Macs share. | $19, 7-day trial |
 | **[PaletteFrame](https://paletteframe.app)** | Turns videos and still images into perceptual color palettes, time-based Color Stories, and production-ready exports. | $14.99 |
 | **[ProxyForge](https://proxyforge.app)** | Creates relink-ready ProRes, H.264, and HEVC proxies locally on your Mac. | $14.99 |
+| **[Freeside](https://freeside.floor1point2.com)** | Free space and speed for every drive in the menu bar, and which apps and files are stopping a drive from ejecting. | $6, 7-day trial |
+| **[Flatline](https://flatline.floor1point2.com)** | CPU, memory and network in the menu bar, and which app is slowing your Mac when something does. | $6, 7-day trial |
+| **[Straylight](https://straylight.floor1point2.com)** | Latency, jitter and packet loss to your router and to the internet, side by side in the menu bar. | $6, 7-day trial |
 
-One key for both Blit and Rune is $29.
+One key for both Blit and Rune is $29, and one key for Freeside, Flatline and Straylight is $12.
 
 ### `02` iPhone apps
 
