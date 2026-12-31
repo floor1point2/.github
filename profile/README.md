@@ -8,7 +8,7 @@
 | **[Rune](https://rune.floor1point2.com)** | A small, fast text editor with one scratch file on all your Macs. | $19, 7-day trial |
 | **Blit + Rune** | Both apps, one license key. | **$29**, save $9 · [buy](https://floor1point2.lemonsqueezy.com/checkout/buy/0806ba8d-43c9-4b28-9c1f-ba63102b8a4b?desc=0) |
 | **[PaletteFrame](https://paletteframe.floor1point2.com)** | Turns videos and still images into perceptual color palettes, time-based Color Stories, and production-ready exports. | $14.99 |
-| **[ProxyForge](https://proxyforge.app)** | Creates relink-ready ProRes, H.264, and HEVC proxies locally on your Mac. | $14.99 |
+| **[ProxyForge](https://proxyforge.floor1point2.com)** | Creates relink-ready ProRes, H.264, and HEVC proxies locally on your Mac. | $14.99 |
 | **[Freeside](https://freeside.floor1point2.com)** | Free space and speed for every drive, and what's blocking an eject. | $6, 7-day trial |
 | **[Flatline](https://flatline.floor1point2.com)** | CPU, memory and network, and which app is slowing your Mac. | $6, 7-day trial |
 | **[Straylight](https://straylight.floor1point2.com)** | Latency, jitter and packet loss to your router and the internet. | $6, 7-day trial |
